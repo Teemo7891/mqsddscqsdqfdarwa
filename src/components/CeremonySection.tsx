@@ -4,7 +4,7 @@ const events = [
   {
     icon: UtensilsCrossed,
     title: 'Réception & Dîner',
-    time: '18h00',
+    time: '21h00',
     location: 'La salle des fetes providence',
     address: 'Oujda, Maroc',
     description: 'Un dîner gastronomique suivi d\'une soirée dansante sous les étoiles.',
